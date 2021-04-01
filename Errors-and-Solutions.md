@@ -1,1 +1,1 @@
-# Possible errors and their solutions
+Possible errors and their solutions
