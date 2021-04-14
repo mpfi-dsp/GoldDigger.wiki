@@ -9,6 +9,6 @@ Add yourself as a Docker user
 `$ usermod -aG docker user_name`
 
 ### Error:
-
+![](https://user-images.githubusercontent.com/61287427/114754825-00f0d280-9d27-11eb-8049-0d56c7d79983.PNG)
 
 ### Solution:
