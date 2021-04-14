@@ -8,8 +8,12 @@ The purpose of the Docker container is to improve stability and allow for ease o
 ## Docker container commands
 
 **To add oneself as a Docker user:**
+
 `$ sudo usermod -aG docker user_name`
+
 Log out and log back in to get new permissions, or run:
+
 `$ su -username`
+
 to create a new shell with new privileges without relogging.
 
