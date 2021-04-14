@@ -26,3 +26,15 @@ to create a new shell with new privileges without relogging.
 **To enter a running Docker container:**
 
 `$ docker exec -ti container_name /bin/bash`
+
+**To stop a running Docker container**
+
+`$ docker stop container_name`
+
+**To remove a Docker container:**
+
+`$ docker rm container_name`
+
+OR
+
+`$ docker rm -f container_name`
