@@ -1,1 +1,1 @@
-What each script in the scripts file does
+## Notes on each .sh file within the scripts folder
