@@ -39,6 +39,16 @@ or other OperationalError message
 Enter Docker container and run the following:
 
 `$ python manage.py makemigrations`
+
 `$ python manage.py migrate`
 
 
+### Error:
+
+"conflicting migrations detected" 
+
+### Solution:
+
+Enter Docker container and run:
+
+`python manage.py makemigrations --merge`
