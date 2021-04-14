@@ -25,3 +25,11 @@ Attempted to read a PyTorch file with version 3, but maximum supported version f
 
 ### Solution:
 This error occurred when attempting to add a new trained model to the web tool. The new trained model came from a computer with PyTorch 1.8 and cuda 11, whereas the web tool runs with PyTorch 1.4 and cuda 10.1. New models need to be trained using the same versions as the web tool in order for the web tool to be able to use the new model on images. Retrain the model within the Docker container to ensure that the versions are consistent.
+
+### Error:
+
+**OperationalError at /image_upload/**
+GD_app_emimage has no column named coordinates6nm
+
+or other OperationalError message
+
