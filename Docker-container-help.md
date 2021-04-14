@@ -17,3 +17,12 @@ Log out and log back in to get new permissions, or run:
 
 to create a new shell with new privileges without relogging.
 
+
+**To get a list of all running Docker containers:**
+
+`$ docker ps`
+
+
+**To enter a running Docker container:**
+
+`$ docker exec -ti container_name /bin/bash`
