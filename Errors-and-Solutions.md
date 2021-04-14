@@ -17,3 +17,11 @@ OSError at /image_upload/
 ### Solution:
 
 This error message was fixed by remounting the shared drive on the profile hosting the web tool and restarting the Docker containers. Make sure the path in the config.py file specified under LOCAL_IMAGE_FOLDER is one that exists, contains the expected files, and is accessible by the computer profile that is hosting the web tool. 
+
+### Error:
+![Attempted to read a PyTorch file with version 3, but maximum supported version for reading is 2.](https://user-images.githubusercontent.com/61287427/114755710-f5ea7200-9d27-11eb-9114-84f25fa1b30f.png)
+
+Attempted to read a PyTorch file with version 3, but maximum supported version for reading is 2. Your PyTorch installation may be too old. 
+
+### Solution:
+This error occurred when attempting to add a new trained model to the web tool. The new trained model came from a computer with PyTorch 1.8 and cuda 11, whereas the web tool runs with PyTorch 1.4 and cuda 10.1. New models need to be trained using the same versions as the web tool in order for the web tool to be able to use the new model on images. Retrain the model within the Docker container to ensure that the versions are consistent.
