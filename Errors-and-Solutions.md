@@ -29,7 +29,16 @@ This error occurred when attempting to add a new trained model to the web tool. 
 ### Error:
 
 **OperationalError at /image_upload/**
+
 GD_app_emimage has no column named coordinates6nm
 
 or other OperationalError message
+
+### Solution:
+
+Enter Docker container and run the following:
+
+`$ python manage.py makemigrations`
+`$ python manage.py migrate`
+
 
