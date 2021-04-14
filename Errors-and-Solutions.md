@@ -7,3 +7,8 @@
 Add yourself as a Docker user
 
 `$ usermod -aG docker user_name`
+
+### Error:
+
+
+### Solution:
