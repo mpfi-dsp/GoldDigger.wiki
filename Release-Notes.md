@@ -1,4 +1,4 @@
-**UPCOMING: 1.06 (in development in queue-file branch**
+**UPCOMING: 1.06 (in development in queue-file branch)**
 * Users can add new folders to a queue while images in a previous folder are being run.
 
 **1.05**
