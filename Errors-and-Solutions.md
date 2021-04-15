@@ -55,6 +55,7 @@ Enter Docker container and run:
 
 ### Error:
 ![The connection was reset](https://user-images.githubusercontent.com/61287427/114898406-0f4ef500-9de0-11eb-8f5a-c979d08635ae.png)
+
 The connection was reset. 
 The connection to the server was reset while the page was loading.
 
