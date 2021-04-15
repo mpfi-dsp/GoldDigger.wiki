@@ -1,1 +1,2 @@
-Notes about what each new version includes 
+**1.03**
+* Added threshold sensitivity parameter.
