@@ -10,8 +10,17 @@ Downloads the Gold Digger trained models (checkpoints) from SharePoint links whe
 
 **run_celery.sh**
 
+Runs the Gold Digger docker container and starts Celery (asynchronous task manager). Messages and errors from Celery will appear in this terminal window. Run this script after run_redis.sh.
+
 **run_django.sh**
+
+Runs the Django server (in a new terminal after run_celery.sh and run_redis.sh have been run).
 
 **run_docker_detached.sh**
 
+Runs the webtool without producing terminal outputs. After running this script, the terminal window can be closed and the user can log out without shutting down the webtool. If a Docker container is started using this script, it will need to be manually closed. 
+
 **run_redis.sh**
+
+Runs the Redis server, used to communicate between Django and Celery. Does not provide terminal output. 
+
