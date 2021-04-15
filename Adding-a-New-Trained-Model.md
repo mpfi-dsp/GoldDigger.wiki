@@ -1,1 +1,1 @@
-how to add new trained model
+how to add new trained model (instructions will be added once I have the new model)
