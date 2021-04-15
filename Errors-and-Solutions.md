@@ -52,3 +52,12 @@ Enter Docker container and run the following:
 Enter Docker container and run:
 
 `python manage.py makemigrations --merge`
+
+### Error:
+![The connection was reset](https://user-images.githubusercontent.com/61287427/114898406-0f4ef500-9de0-11eb-8f5a-c979d08635ae.png)
+The connection was reset. 
+The connection to the server was reset while the page was loading.
+
+### Solution:
+
+This likely means that Django is not running. Rerun bash scripts and then reload the page.
