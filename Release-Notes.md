@@ -1,3 +1,6 @@
+**UPCOMING: 1.06 (in development in queue-file branch**
+* Users can add new folders to a queue while images in a previous folder are being run.
+
 **1.05**
 * Added "03/25/2021 Experimental GoldDigger" model to model dropdown (currently not functional due to incompatible checkpoints, will be replaced soon).
 * Added docstrings for some functions
