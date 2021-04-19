@@ -1,5 +1,8 @@
-**UPCOMING: 1.06 (in development in queue-file branch)**
+**UPCOMING: 1.07 (in development in queue-file branch)**
 * Users can add new folders to a queue while images in a previous folder are being run.
+
+**1.06**
+* Replaced preview image on Previous Runs tab and preview.png in output zip file with a PNG of the original image with area labels (to match GDTerminal). 
 
 **1.05**
 * Added "03/25/2021 Experimental GoldDigger" model to model dropdown (currently not functional due to incompatible checkpoints, will be replaced soon).
