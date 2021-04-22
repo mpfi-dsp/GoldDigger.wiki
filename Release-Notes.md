@@ -3,6 +3,7 @@
 
 **1.06**
 * Replaced preview image on Previous Runs tab and preview.png in output zip file with a PNG of the original image with area labels (to match GDTerminal). 
+* Added new test models balanced and greenonly. These will be replaced.
 
 **1.05**
 * Added "03/25/2021 Experimental GoldDigger" model to model dropdown (currently not functional due to incompatible checkpoints, will be replaced soon).
