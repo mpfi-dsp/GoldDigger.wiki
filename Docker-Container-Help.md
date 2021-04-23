@@ -27,6 +27,8 @@ to create a new shell with new privileges without relogging.
 
 `$ docker exec -ti container_name /bin/bash`
 
+Type `$ exit` while within a Docker container to leave.
+
 **To stop a running Docker container:**
 
 `$ docker stop container_name`
