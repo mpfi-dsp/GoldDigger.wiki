@@ -13,4 +13,14 @@
 * Delete the part of the new link that is after the "?" and replace it with "download=1". 
 For example, if the link is "https://maxplanckflorida.sharepoint.com/:u:/s/dsp-tm/EYAW60h1luRGmW-Qqu2lXCIBX2TAxxMuLrrowH2vpyMIuA?e=VfSQff", then delete "e=VfSQff" and replace it with "download=1" so that the new link is "https://maxplanckflorida.sharepoint.com/:u:/s/dsp-tm/EYAW60h1luRGmW-Qqu2lXCIBX2TAxxMuLrrowH2vpyMIuA?download=1".
 * At the end of this line, replace the folder name in the file path with the name of the new trained model. For example, if the file path is "media/PIX2PIX/checkpoints/greenonly_0422/latest_net_G.pth", replace "greenonly_0422" with the name of the new model.
+* Save download_models.sh.
+* Within the command line in the GoldDigger folder, run `$ sh scripts/download_models.sh` to download the new trained model.
 
+
+### Troubleshooting
+
+* "ERROR 403: Forbidden" after running download_models.sh
+
+![ERROR 403: Forbidden](https://user-images.githubusercontent.com/61287427/116267114-1bc13f00-a74a-11eb-983d-7ff7446542fb.png)
+
+This means that the link to the new model does not have the correct permission settings. Within SharePoint/OneDrive, make sure the link is set to "Anyone with the link can view."
