@@ -18,6 +18,9 @@ For example, if the link is "https://maxplanckflorida.sharepoint.com/:u:/s/dsp-t
 * Check media/PIX2PIX/checkpoints to ensure that the new trained models have been downloaded correctly.
 * To make the new model appear in the dropdown on the GoldDigger webtool, open GoldDigger/GDapp/models.py. 
 * At the beginning of the file, there should be a list called `TRAINED_MODEL_CHOICES`. Add an item to this list in the format `('model_folder_name', 'Webtool Display Name')`
+
+![TRAINED_MODEL_CHOICES](https://user-images.githubusercontent.com/61287427/116267701-a73ad000-a74a-11eb-9fb8-8b12952bbcbe.png)
+
 * Save and close models.py and restart the webtool.
 
 
