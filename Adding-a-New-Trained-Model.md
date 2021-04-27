@@ -21,6 +21,8 @@ For example, if the link is "https://maxplanckflorida.sharepoint.com/:u:/s/dsp-t
 
 ![TRAINED_MODEL_CHOICES](https://user-images.githubusercontent.com/61287427/116267701-a73ad000-a74a-11eb-9fb8-8b12952bbcbe.png)
 
+The `model_folder_name` needs to match the name of a folder inside media/PIX2PIX/checkpoints
+
 * Save and close models.py and restart the webtool.
 
 
