@@ -15,6 +15,12 @@ For example, if the link is "https://maxplanckflorida.sharepoint.com/:u:/s/dsp-t
 * At the end of this line, replace the folder name in the file path with the name of the new trained model. For example, if the file path is "media/PIX2PIX/checkpoints/greenonly_0422/latest_net_G.pth", replace "greenonly_0422" with the name of the new model.
 * Save download_models.sh.
 * Within the command line in the GoldDigger folder, run `$ sh scripts/download_models.sh` to download the new trained model.
+* Check media/PIX2PIX/checkpoints to ensure that the new trained models have been downloaded correctly.
+* To make the new model appear in the dropdown on the GoldDigger webtool, open GoldDigger/GDapp/models.py. 
+* At the beginning of the file, there should be a list called `TRAINED_MODEL_CHOICES`. Add an item to this list in the format `('model_folder_name', 'Webtool Display Name')`
+* Save and close models.py and restart the webtool.
+
+
 
 
 ### Troubleshooting
