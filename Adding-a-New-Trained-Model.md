@@ -1,1 +1,16 @@
-how to add new trained model (instructions will be added once I have the new model)
+### This page provides instructions on how to add a new trained model to the GoldDigger web tool. 
+
+* Within the GoldDigger/scripts folder, locate and open download_models.sh. 
+* At the top of the download_models.sh file, copy and paste one of the "mkdir" lines, and replace the end of the path with the name of the new trained model. For example, one could duplicate the line `mkdir -p media/PIX2PIX/checkpoints/greenonly_0422/` and then replace `greenonly_0422` with the name of the new model. 
+
+![Screenshot of the beginning of download_models.sh (mkdir statements)](https://user-images.githubusercontent.com/61287427/116264182-16fb8b80-a748-11eb-8053-41abab973269.png)
+
+* Upload the new trained model to Microsoft SharePoint or OneDrive, and copy the link to the file's location. Make sure that link access is set to "Anyone with the link can view."
+* Duplicate one of the wget lines in the download_models.sh file, and replace the link with the link to the new model's location. 
+
+![wget lines in download_models.sh](https://user-images.githubusercontent.com/61287427/116265310-0566b380-a749-11eb-9021-eff1c2909c37.png)
+
+* Delete the part of the new link that is after the "?" and replace it with "download=1". 
+For example, if the link is "https://maxplanckflorida.sharepoint.com/:u:/s/dsp-tm/EYAW60h1luRGmW-Qqu2lXCIBX2TAxxMuLrrowH2vpyMIuA?e=VfSQff", then delete "e=VfSQff" and replace it with "download=1" so that the new link is "https://maxplanckflorida.sharepoint.com/:u:/s/dsp-tm/EYAW60h1luRGmW-Qqu2lXCIBX2TAxxMuLrrowH2vpyMIuA?download=1".
+* At the end of this line, replace the folder name in the file path with the name of the new trained model. For example, if the file path is "media/PIX2PIX/checkpoints/greenonly_0422/latest_net_G.pth", replace "greenonly_0422" with the name of the new model.
+
