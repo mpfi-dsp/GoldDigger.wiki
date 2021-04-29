@@ -1,5 +1,6 @@
 **1.07**
 * Users can add new folders to a queue while images in a previous folder are being run.
+* Output preview is now the cropped version of the original image with area labels.
 
 **1.06**
 * Replaced preview image on Previous Runs tab and preview.png in output zip file with a PNG of the original image with area labels (to match GDTerminal). 
