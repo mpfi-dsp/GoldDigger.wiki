@@ -1,6 +1,10 @@
 **1.07**
 * Users can add new folders to a queue while images in a previous folder are being run.
 * Output preview is now the cropped version of the original image with area labels.
+* There is no longer a mask dropdown on the image upload page. Users must now select a folder of images and masks (masks still optional).
+* Fixed bug where queue could never continue if stalled by a single file (still needs testing).
+* Newest trained models as of 04/22/2021 added to dropdown and to download_models.sh script.
+
 
 **1.06**
 * Replaced preview image on Previous Runs tab and preview.png in output zip file with a PNG of the original image with area labels (to match GDTerminal). 
