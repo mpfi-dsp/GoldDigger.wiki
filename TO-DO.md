@@ -16,3 +16,4 @@
 * Create document with list of functions in each file, what they do, and description of params and output
 * clean out pix2pix file (lots of old stuff)
 * add errors to github error log
+* Move these TO-DO items to the projects tab of github
