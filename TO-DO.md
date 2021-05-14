@@ -6,6 +6,7 @@
 * add status field to EMImage object
 * update status field in run.py functions
 * display status field in unfinished runs page
+* add validation to cutoff string (or change to another selection method) to ensure that only valid cutoff strings are inputted
 
 **Readability/Documentation**
 * Put docstrings on all functions and classes to describe (for python files)
