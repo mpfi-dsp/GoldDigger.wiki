@@ -62,3 +62,13 @@ The connection to the server was reset while the page was loading.
 ### Solution:
 
 This likely means that Django is not running. Rerun bash scripts and then reload the page.
+
+### Error:
+![Image upload page with empty dropdown](https://user-images.githubusercontent.com/61287427/123298832-e6856300-d4e6-11eb-9e62-520b9f28822e.png)
+
+Webtool and image upload page works but in the local folder upload dropdown no files are listed. 
+
+### Solution:
+
+This likely means that the path in the config.py file to the shared drive folder needs to be updated (typo or it leads to the wrong file).
+
