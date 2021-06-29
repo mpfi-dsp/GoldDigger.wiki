@@ -42,6 +42,8 @@ Enter Docker container and run the following:
 
 `$ python manage.py migrate`
 
+Some information [here](https://stackoverflow.com/questions/26312219/operationalerror-no-such-column-django).
+
 
 ### Error:
 
@@ -79,3 +81,5 @@ django.db.migrations.exceptions.NodeNotFoundError: Migration GDapp.0014_merge_20
 ### Solution: 
 
 Removed new migrations and deleted pycache.
+
+
