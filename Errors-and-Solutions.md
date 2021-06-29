@@ -72,3 +72,10 @@ Webtool and image upload page works but in the local folder upload dropdown no f
 
 This likely means that the path in the config.py file to the shared drive folder needs to be updated (typo or it leads to the wrong file).
 
+### Error:
+
+django.db.migrations.exceptions.NodeNotFoundError: Migration GDapp.0014_merge_20210106_1507 dependencies reference nonexistent parent node
+
+### Solution: 
+
+Removed new migrations and deleted pycache.
