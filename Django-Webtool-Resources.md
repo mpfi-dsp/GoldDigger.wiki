@@ -19,4 +19,16 @@ Below are some links that I used as resources when learning about Django and dev
 * [Merging 2 branches together in Git](https://stackoverflow.com/questions/3404294/merging-2-branches-together-in-git)
 * [git-merge Documentation](https://git-scm.com/docs/git-merge)
 * [Getting Started Quickly With Django Logging](https://www.scalyr.com/blog/getting-started-quickly-django-logging)
+* [Logging | Django Documentation](https://docs.djangoproject.com/en/3.1/topics/logging/)
+* [Model Field Reference | Django Documentation](https://docs.djangoproject.com/en/dev/ref/models/fields/)
+* [Clean Code | Code with Mosh](https://codewithmosh.com/p/clean-code)
+* [Celery Chained Tasks](https://docs.celeryproject.org/en/stable/userguide/canvas.html#chains)
+* [Sending messages to groups in Django Channels 2](https://stackoverflow.com/questions/48855417/sending-messages-to-groups-in-django-channels-2)
+* [Documenting your projects on GitHub](https://guides.github.com/features/wikis/)
+* [Python Docstrings](https://www.geeksforgeeks.org/python-docstrings/)
+* [Django Favicon Setup](https://automationpanda.com/2017/12/17/django-favicon-setup-including-admin/)
+* [How can I execute a python script from an html button?](https://stackoverflow.com/questions/48552343/how-can-i-execute-a-python-script-from-an-html-button)
+* [Validators | Django Documentation](https://docs.djangoproject.com/en/3.2/ref/validators/)
+* [Git pull till a particular commit](https://stackoverflow.com/questions/31462683/git-pull-till-a-particular-commit)
+
 
