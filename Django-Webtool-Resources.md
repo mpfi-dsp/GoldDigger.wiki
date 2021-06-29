@@ -30,5 +30,6 @@ Below are some links that I used as resources when learning about Django and dev
 * [How can I execute a python script from an html button?](https://stackoverflow.com/questions/48552343/how-can-i-execute-a-python-script-from-an-html-button)
 * [Validators | Django Documentation](https://docs.djangoproject.com/en/3.2/ref/validators/)
 * [Git pull till a particular commit](https://stackoverflow.com/questions/31462683/git-pull-till-a-particular-commit)
+* [Why does Celery need a message broker?](https://stackoverflow.com/questions/50893988/why-does-celery-needs-a-message-broker)
 
 
