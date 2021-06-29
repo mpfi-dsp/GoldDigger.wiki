@@ -1,3 +1,6 @@
+**1.09**
+* Added status updates on unfinished runs page.
+
 **1.08**
 * Added a "Clear Queue" button to reset the queue.
 
